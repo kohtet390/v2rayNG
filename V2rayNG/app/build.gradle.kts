@@ -14,11 +14,11 @@ android {
     }
 
     defaultConfig {
-        applicationId = "com.v2ray.ang"
+        applicationId = "com.zy.freevpn"
         minSdk = 24
         targetSdk = 37
         versionCode = 765
-        versionName = "2.4.5"
+        versionName = "1.0.0"
 
         val abiFilterList = (properties["ABI_FILTERS"] as? String)?.split(';')
         splits {
